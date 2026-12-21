@@ -226,7 +226,7 @@ This project was developed collaboratively by:
 
 1. Mohamed Mahmoud Ibrahim
 2. Mohamed Mahmoud Mabrouk
-3. Mohamed Ali Ezzazy
+3. Mohamed Ali Azazi
 4. Abdullah Mohamed Ali
 5. Esraa Safwat Mohamed
 6. Marina Bassem Amin
