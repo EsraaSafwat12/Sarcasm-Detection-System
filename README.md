@@ -1,2 +1,238 @@
-# Sarcasm-Detection-System
-A Machine Learning project for sarcasm detection in news headlines using traditional ML and transformer-based models.
+# Sarcasm Detection System
+
+A Machine Learning project for detecting sarcasm in news headlines using traditional Machine Learning and Transformer-based Deep Learning models.
+
+## Project Overview
+
+Sarcasm is difficult to detect automatically because its meaning often depends on context, word choice, and the difference between literal and intended meaning.
+
+This project aims to build and evaluate a Sarcasm Detection System that classifies news headlines into two categories:
+
+- **Sarcastic**
+- **Not Sarcastic**
+
+The project explores traditional Machine Learning techniques and multiple Transformer architectures, compares their performance, and provides a prediction interface through an API and a web-based frontend.
+
+## Project Objectives
+
+- Prepare and analyze the news headlines dataset.
+- Build a traditional Machine Learning baseline.
+- Fine-tune and evaluate multiple Transformer models.
+- Compare model performance using standard evaluation metrics.
+- Apply Explainable AI techniques to understand model predictions.
+- Develop a FastAPI backend for model inference.
+- Build a simple interactive frontend.
+- Explore real-time prediction and model optimization techniques.
+
+## Dataset
+
+**News Headlines Dataset for Sarcasm Detection**
+
+The project uses the dataset from Kaggle:
+
+[News Headlines Dataset for Sarcasm Detection](https://www.kaggle.com/datasets/rmisra/news-headlines-dataset-for-sarcasm-detection)
+
+The dataset contains news headlines labeled as sarcastic or non-sarcastic.
+
+### Data Preparation
+
+The preprocessing workflow includes:
+
+- Dataset inspection.
+- Data cleaning and duplicate handling.
+- Missing-value inspection.
+- Label distribution analysis.
+- Train, validation, and test splitting.
+- Text preprocessing and tokenization.
+
+The shared processed dataset and splits are used to ensure a fair comparison between models.
+
+## Models
+
+The project includes a traditional Machine Learning baseline and six Transformer-based models.
+
+### 1. Traditional Machine Learning
+
+- TF-IDF for text feature extraction.
+- Logistic Regression as the baseline classifier.
+
+### 2. Transformer Models
+
+| Model | Architecture |
+|---|---|
+| DistilBERT | Lightweight BERT |
+| ALBERT | A Lite BERT |
+| MiniLM | Lightweight Transformer |
+| ELECTRA-small | Efficiently Learning an Encoder |
+| RoBERTa-base | Robustly Optimized BERT |
+| BERT-base | Bidirectional Encoder Representations from Transformers |
+
+Each model is trained and evaluated using the project's shared data splits and evaluation setup.
+
+## Project Workflow
+
+1. **Data Preparation:** Inspect, clean, and prepare the dataset.
+2. **Exploratory Data Analysis:** Analyze the dataset and class distribution.
+3. **Baseline Development:** Build a TF-IDF and Logistic Regression baseline.
+4. **Transformer Fine-Tuning:** Train and fine-tune the selected Transformer models.
+5. **Model Evaluation:** Evaluate models on the test set.
+6. **Model Comparison:** Compare the performance of the different approaches.
+7. **Explainability:** Interpret predictions using Explainable AI techniques.
+8. **Deployment:** Provide prediction functionality through FastAPI and an interactive frontend.
+
+## Evaluation Metrics
+
+The models are evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+Additional performance measurements include model size and inference time.
+
+A comparison between the baseline and Transformer models is used to analyze their performance.
+
+## Explainable AI
+
+The project uses Explainable AI techniques to help understand model predictions.
+
+The implemented approaches include:
+
+- **LIME:** Local Interpretable Model-Agnostic Explanations.
+- **Token Attribution:** Identifying tokens that contribute to a model's prediction.
+
+These techniques help interpret why a headline is classified as sarcastic or non-sarcastic.
+
+## Bonus Features
+
+The project includes additional implementation work beyond the core model development.
+
+### Real-Time Prediction
+
+Prediction functionality that updates when the headline input or selected model changes.
+
+### FastAPI Backend
+
+A REST API that provides model predictions.
+
+Main endpoints:
+
+- `GET /health` – Check API status and available models.
+- `POST /predict` – Predict whether a headline is sarcastic.
+
+### Interactive Frontend
+
+A Gradio-based interface that allows users to:
+
+- Enter a news headline.
+- Select a trained model.
+- View the predicted label.
+- View prediction confidence.
+
+### LoRA / Quantization
+
+Model optimization techniques explored as an additional project feature. Implementation details and results are documented in the corresponding project folder.
+
+## Technologies & Tools
+
+- Python
+- PyTorch
+- Hugging Face Transformers
+- Scikit-learn
+- Pandas
+- NumPy
+- NLTK
+- LIME
+- FastAPI
+- Gradio
+- Google Colab
+- Google Drive
+- Git & GitHub
+
+## Repository Structure
+
+```text
+Sarcasm-Detection-System/
+│
+├── README.md
+│
+├── Data_Preparation/
+│
+├── Baseline_Model/
+│
+├── Transformer_Models/
+│   ├── DistilBERT/
+│   ├── ALBERT/
+│   ├── MiniLM/
+│   ├── ELECTRA/
+│   ├── RoBERTa/
+│   └── BERT/
+│
+├── Evaluation_Comparison/
+│
+├── Explainability/
+│
+├── FastAPI/
+│
+├── Frontend/
+│
+└── LoRA_Quantization/
+```
+
+*The repository structure will be updated as project components are added by the team.*
+
+## How to Run
+
+The notebooks are designed to run in Google Colab.
+
+1. Clone or download this repository.
+2. Open the required notebook in Google Colab.
+3. Install the required dependencies specified in the notebook.
+4. Mount Google Drive if the notebook requires shared datasets or saved model checkpoints.
+5. Make sure the required dataset and model files are available in the expected paths.
+6. Run the notebook cells in order.
+
+**Note:** Dataset files and large trained model checkpoints are stored separately in Google Drive and are not necessarily included in this GitHub repository.
+
+### Running the API
+
+Install the required dependencies and run the FastAPI application using Uvicorn:
+
+```bash
+uvicorn app:app --host 127.0.0.1 --port 8000
+```
+
+Open the API documentation at:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### Running the Frontend
+
+Run the Gradio application:
+
+```bash
+python app.py
+```
+
+Make sure the FastAPI backend is running and accessible before requesting predictions from the frontend.
+
+## Team Members
+
+This project was developed collaboratively by:
+
+1. Mohamed Mahmoud Ibrahim
+2. Mohamed Mahmoud Mabrouk
+3. Mohamed Ali Ezzazy
+4. Abdullah Mohamed Ali
+5. Esraa Safwat Mohamed
+6. Marina Bassem Amin
+
+## Project Status
+
+The project combines traditional Machine Learning, Transformer-based models, model evaluation, explainability, and deployment components.
+
+Individual notebooks, implementation details, and results are maintained in their corresponding repository folders.
