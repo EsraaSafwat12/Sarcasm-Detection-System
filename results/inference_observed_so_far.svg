@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470">
+<rect width="100%" height="100%" fill="white"/>
+<text x="190" y="38" font-family="Arial" font-size="24" font-weight="bold">Inference time (ms per sample)</text>
+<text x="178" y="92" font-family="Arial" font-size="15" text-anchor="end">Baseline</text>
+<rect x="190" y="72" width="730" height="26" fill="#edf1f5" rx="3"/>
+<rect x="190" y="72" width="8.88" height="26" fill="#3778b8" rx="3"/>
+<text x="206.8768" y="91" font-family="Arial" font-size="14">0.0608</text>
+<text x="178" y="140" font-family="Arial" font-size="15" text-anchor="end">DistilBERT</text>
+<rect x="190" y="120" width="730" height="26" fill="#edf1f5" rx="3"/>
+<rect x="190" y="120" width="330.69" height="26" fill="#3778b8" rx="3"/>
+<text x="528.69" y="139" font-family="Arial" font-size="14">2.265</text>
+<text x="178" y="188" font-family="Arial" font-size="15" text-anchor="end">ALBERT</text>
+<rect x="190" y="168" width="730" height="26" fill="#edf1f5" rx="3"/>
+<rect x="190" y="168" width="675.54" height="26" fill="#3778b8" rx="3"/>
+<text x="873.542" y="187" font-family="Arial" font-size="14">4.627</text>
+<text x="178" y="236" font-family="Arial" font-size="15" text-anchor="end">MiniLM</text>
+<rect x="190" y="216" width="730" height="26" fill="#edf1f5" rx="3"/>
+<rect x="190" y="216" width="97.09" height="26" fill="#3778b8" rx="3"/>
+<text x="295.09000000000003" y="235" font-family="Arial" font-size="14">0.665</text>
+<text x="178" y="284" font-family="Arial" font-size="15" text-anchor="end">ELECTRA-small</text>
+<rect x="190" y="264" width="730" height="26" fill="#edf1f5" rx="3"/>
+<rect x="190" y="264" width="105.27" height="26" fill="#3778b8" rx="3"/>
+<text x="303.26599999999996" y="283" font-family="Arial" font-size="14">0.721</text>
+<text x="178" y="332" font-family="Arial" font-size="15" text-anchor="end">RoBERTa-base</text>
+<rect x="190" y="312" width="730" height="26" fill="#edf1f5" rx="3"/>
+<rect x="190" y="312" width="547.94" height="26" fill="#3778b8" rx="3"/>
+<text x="745.938" y="331" font-family="Arial" font-size="14">3.753</text>
+<text x="178" y="380" font-family="Arial" font-size="15" text-anchor="end">BERT-base</text>
+<rect x="190" y="360" width="730" height="26" fill="#edf1f5" rx="3"/>
+<rect x="190" y="360" width="601.52" height="26" fill="#3778b8" rx="3"/>
+<text x="799.52" y="379" font-family="Arial" font-size="14">4.12</text>
+</svg>

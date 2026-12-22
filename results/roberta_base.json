@@ -1,0 +1,14 @@
+{
+  "model": "RoBERTa-base",
+  "model_key": "roberta_base",
+  "checkpoint": "FacebookAI/roberta-base",
+  "accuracy": 0.9387,
+  "precision": 0.9168,
+  "recall": 0.9459,
+  "f1_score": 0.9311,
+  "model_size_mib": 478.91,
+  "inference_time_sec": 9.987,
+  "inference_ms_per_sample": 3.753,
+  "test_samples": 2661,
+  "metrics_source": "Values supplied by the user from the Colab test evaluation."
+}
