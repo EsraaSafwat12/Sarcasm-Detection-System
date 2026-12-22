@@ -92,17 +92,7 @@ The models are evaluated using:
 
 Additional performance measurements include model size and inference time.
 
-A comparison between the baseline and Transformer models is used to analyze their performance (full details and charts are in [`results/`](results/)).
-
-| Model | Accuracy | Precision | Recall | F1-score | Size (MiB) | ms/Sample |
-|---|---:|---:|---:|---:|---:|---:|
-| TF-IDF + Logistic Regression (baseline) | 0.8478 | 0.8276 | 0.8240 | 0.8258 | 0.44 | 0.061 |
-| DistilBERT | 0.9241 | 0.9198 | 0.9056 | 0.9126 | 256.10 | 2.265 |
-| ALBERT | 0.9290 | 0.9200 | 0.9176 | 0.9188 | 46.75 | 4.627 |
-| MiniLM | 0.9098 | 0.9061 | 0.8858 | 0.8958 | 87.34 | 0.665 |
-| ELECTRA-small | 0.9068 | 0.9164 | 0.8661 | 0.8906 | 52.39 | 0.721 |
-| **RoBERTa-base** | **0.9387** | 0.9168 | **0.9459** | **0.9311** | 478.91 | 3.753 |
-| BERT-base | 0.9263 | **0.9353** | 0.8936 | 0.9140 | 418.35 | 4.120 |
+A comparison between the baseline and Transformer models is used to analyze their performance.
 
 ## Explainable AI
 
@@ -167,35 +157,31 @@ Model optimization techniques explored as an additional project feature. Impleme
 Sarcasm-Detection-System/
 │
 ├── README.md
-├── requirements.txt
-├── .gitignore
 │
-├── DataSet/
-│   └── Sarcasm_Headlines_Dataset_v2.json
+├── Data_Preparation/
 │
-├── notebooks/
-│   ├── Sarcasm_Detection_Data_Preparation_Baseline_All_In_One.ipynb
-│   ├── DistilBERT_Sarcasm_Detection.ipynb
-│   ├── ALBERT_Sarcasm_Detection.ipynb
-│   ├── MiniLM_Sarcasm_Detection.ipynb
-│   ├── ELECTRA_Small_Sarcasm_Detection.ipynb
-│   ├── BERT_Base_Sarcasm_Detection.ipynb
-│   └── Quantization_Comparison.ipynb
+├── Baseline_Model/
 │
-├── results/
-│   ├── Compare_Sarcasm_Models.ipynb
-│   ├── comparison_table.csv
-│   ├── README.md
-│   ├── *.json
-│   └── *.svg
+├── Transformer_Models/
+│   ├── DistilBERT/
+│   ├── ALBERT/
+│   ├── MiniLM/
+│   ├── ELECTRA/
+│   ├── RoBERTa/
+│   └── BERT/
 │
-├── api/
-│   ├── __init__.py
-│   └── app.py
+├── Evaluation_Comparison/
 │
-└── frontend/
-    └── app.py
+├── Explainability/
+│
+├── FastAPI/
+│
+├── Frontend/
+│
+└── LoRA_Quantization/
 ```
+
+*The repository structure will be updated as project components are added by the team.*
 
 ## How to Run
 
@@ -212,11 +198,10 @@ The notebooks are designed to run in Google Colab.
 
 ### Running the API
 
-Install the required dependencies and run the FastAPI application from the repository root using Uvicorn:
+Install the required dependencies and run the FastAPI application using Uvicorn:
 
 ```bash
-pip install -r requirements.txt
-uvicorn api.app:app --host 127.0.0.1 --port 8000
+uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
 Open the API documentation at:
@@ -227,10 +212,10 @@ http://127.0.0.1:8000/docs
 
 ### Running the Frontend
 
-Run the Gradio application from the repository root:
+Run the Gradio application:
 
 ```bash
-python frontend/app.py
+python app.py
 ```
 
 Make sure the FastAPI backend is running and accessible before requesting predictions from the frontend.
